@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>EstateHub Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>EstateHub Admin</h2>
+            <ul><li><a href="index.html">← Back to website</a></li></ul>
+        </nav>
+    </header>
+
+    <main class="admin-wrap">
+        <form id="login" class="login-box">
+            <h2>Admin login</h2>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" autocomplete="current-password" required>
+            </div>
+            <p id="login-error" class="form-error" role="alert"></p>
+            <button type="submit" class="submit-btn">Log in</button>
+        </form>
+
+        <div id="panel" hidden>
+            <div class="section-header" style="text-align:left;margin-bottom:0">
+                <h2>Viewing Requests <span id="count" style="font-size:18px;color:#666"></span></h2>
+                <p id="mode" class="admin-note"></p>
+            </div>
+            <div class="admin-tools">
+                <input type="search" id="search" placeholder="Search name, phone, email or property">
+                <select id="status-filter">
+                    <option value="">All statuses</option><option>New</option><option>Contacted</option><option>Completed</option><option>Cancelled</option>
+                </select>
+                <button type="button" id="csv">Download CSV</button>
+                <button type="button" id="logout" class="dark">Log out</button>
+            </div>
+            <div class="admin-table-box">
+                <table>
+                    <thead><tr><th>Received</th><th>Full name</th><th>Phone</th><th>Email</th><th>Property</th><th>Viewing date</th><th>Status</th><th></th></tr></thead>
+                    <tbody id="rows"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>

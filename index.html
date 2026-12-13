@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EstateHub – Real Estate Listings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>EstateHub</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#mortgage">Mortgage</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#viewing">Book a Viewing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Dream Home</h1>
+            <p>
+                Discover beautiful properties, modern homes and
+                affordable spaces that fit your lifestyle.
+            </p>
+            <a href="#properties" class="hero-btn">Explore Properties</a>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="search-container">
+            <div class="search-box">
+                <label for="location">Location</label>
+                <input type="text" id="location" placeholder="e.g. Nairobi, Karen, Kisumu">
+            </div>
+            <div class="search-box">
+                <label for="min-price">Min Price (KSh)</label>
+                <input type="number" id="min-price" min="0" placeholder="Minimum price">
+            </div>
+            <div class="search-box">
+                <label for="max-price">Max Price (KSh)</label>
+                <input type="number" id="max-price" min="0" placeholder="Maximum price">
+            </div>
+            <button type="button" class="search-btn">Search Properties</button>
+            <button type="button" id="reset-btn">Reset Search</button>
+        </div>
+        <p id="search-message" class="search-message" aria-live="polite"></p>
+    </section>
+
+    <section class="properties" id="properties">
+
+        <div class="section-header">
+            <h2>Featured Properties</h2>
+            <p>Explore some of our finest properties available for sale.</p>
+        </div>
+
+        <div class="property-container">
+
+            <div class="property-card" data-name="Modern Family House" data-location="Nairobi, Karen" data-price="25000000" data-type="House" data-beds="4" data-baths="4"
+                 data-desc="Spacious four-bedroom family home on a quiet Karen road, with a large garden, a double garage and a guest wing.">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" data-fallback="images/property1.svg" alt="Modern Family House">
+                <div class="property-info">
+                    <h3>Modern Family House</h3>
+                    <p class="location">Nairobi, Karen</p>
+                    <p class="price">KSh 25,000,000</p>
+                    <p class="desc">Spacious four-bedroom family home with a large garden and double garage.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Luxury Villa" data-location="Nairobi, Runda" data-price="45000000" data-type="Villa" data-beds="5" data-baths="5"
+                 data-desc="Elegant five-bedroom villa in Runda with a swimming pool, landscaped gardens, a home office and 24-hour security.">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" data-fallback="images/property2.svg" alt="Luxury Villa">
+                <div class="property-info">
+                    <h3>Luxury Villa</h3>
+                    <p class="location">Nairobi, Runda</p>
+                    <p class="price">KSh 45,000,000</p>
+                    <p class="desc">Five-bedroom villa with a swimming pool, gardens and 24-hour security.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Modern Apartment" data-location="Nairobi, Kilimani" data-price="8500000" data-type="Apartment" data-beds="2" data-baths="2"
+                 data-desc="Bright two-bedroom apartment in Kilimani with a balcony, backup generator, gym and secure parking close to shops and restaurants.">
+                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=80" data-fallback="images/property3.svg" alt="Modern Apartment">
+                <div class="property-info">
+                    <h3>Modern Apartment</h3>
+                    <p class="location">Nairobi, Kilimani</p>
+                    <p class="price">KSh 8,500,000</p>
+                    <p class="desc">Two-bedroom apartment with a balcony, gym and secure parking.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Starter Studio" data-location="Kiambu, Ruaka" data-price="3000000" data-type="Studio" data-beds="1" data-baths="1"
+                 data-desc="Affordable, well-finished studio near Two Rivers Mall. A great first purchase for young buyers.">
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80" data-fallback="images/property4.svg" alt="Starter Studio">
+                <div class="property-info">
+                    <h3>Starter Studio</h3>
+                    <p class="location">Kiambu, Ruaka</p>
+                    <p class="price">KSh 3,000,000</p>
+                    <p class="desc">Affordable studio near Two Rivers Mall, ideal for first-time buyers.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Beachside Villa" data-location="Mombasa, Nyali" data-price="24000000" data-type="Villa" data-beds="4" data-baths="4"
+                 data-desc="Four-bedroom villa with a garden and swimming pool, five minutes from Nyali beach.">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" data-fallback="images/property5.svg" alt="Beachside Villa">
+                <div class="property-info">
+                    <h3>Beachside Villa</h3>
+                    <p class="location">Mombasa, Nyali</p>
+                    <p class="price">KSh 24,000,000</p>
+                    <p class="desc">Four-bedroom villa with a pool, five minutes from the beach.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Lakeview Maisonette" data-location="Kisumu, Milimani" data-price="12500000" data-type="Maisonette" data-beds="3" data-baths="3"
+                 data-desc="Three-bedroom maisonette in a quiet gated estate in Milimani, with a lake breeze and ample parking.">
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=800&q=80" data-fallback="images/property6.svg" alt="Lakeview Maisonette">
+                <div class="property-info">
+                    <h3>Lakeview Maisonette</h3>
+                    <p class="location">Kisumu, Milimani</p>
+                    <p class="price">KSh 12,500,000</p>
+                    <p class="desc">Three-bedroom maisonette in a quiet gated estate.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+            <div class="property-card" data-name="Family Bungalow" data-location="Nakuru, Milimani" data-price="6800000" data-type="Bungalow" data-beds="3" data-baths="2"
+                 data-desc="Neat three-bedroom bungalow on an eighth-acre plot with a fenced compound and borehole water.">
+                <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=800&q=80" data-fallback="images/property7.svg" alt="Family Bungalow">
+                <div class="property-info">
+                    <h3>Family Bungalow</h3>
+                    <p class="location">Nakuru, Milimani</p>
+                    <p class="price">KSh 6,800,000</p>
+                    <p class="desc">Three-bedroom bungalow with a fenced compound and borehole water.</p>
+                    <a href="#" class="property-btn">View Property</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="price-table" id="compare">
+        <div class="section-header">
+            <h2>Compare Property Prices</h2>
+            <p>Compare our available properties and choose what suits your budget. The table follows your search.</p>
+        </div>
+        <table>
+            <thead>
+                <tr><th>Property</th><th>Location</th><th>Type</th><th>Bedrooms</th><th>Price</th></tr>
+            </thead>
+            <tbody id="price-rows"></tbody>
+        </table>
+    </section>
+
+    <section class="mortgage-calculator" id="mortgage">
+        <div class="section-header">
+            <h2>Mortgage Calculator</h2>
+            <p>Pay a deposit now, and spread the rest of the price over the years you choose.</p>
+        </div>
+
+        <div class="calculator-container">
+
+            <div class="calculator-input">
+                <label for="property-select">Pick a listed property (optional)</label>
+                <select id="property-select"><option value="">Enter my own price</option></select>
+            </div>
+
+            <div class="calculator-input">
+                <label for="property-price">Property Price (KSh)</label>
+                <input type="number" id="property-price" min="100000" step="50000" value="3000000">
+            </div>
+
+            <div class="calculator-input">
+                <label for="deposit-percent">Deposit (%)</label>
+                <input type="number" id="deposit-percent" min="0" max="90" step="1" value="25">
+            </div>
+
+            <div class="calculator-input">
+                <label for="interest-rate">Annual Interest Rate (%)</label>
+                <input type="number" id="interest-rate" min="1" max="40" step="0.1" value="13">
+            </div>
+
+            <div class="calculator-input">
+                <label for="loan-years">Loan Period (Years)</label>
+                <input type="number" id="loan-years" min="1" max="30" step="1" value="20">
+            </div>
+
+            <p id="calc-error" class="form-error" role="alert"></p>
+            <button type="button" id="calculate-btn">Calculate Payment</button>
+
+            <h3 id="monthly-payment">Monthly Payment: KSh 0</h3>
+            <dl class="calc-details">
+                <dt>Deposit to pay now</dt><dd id="calc-deposit">–</dd>
+                <dt>Loan amount</dt><dd id="calc-loan">–</dd>
+                <dt>Total interest</dt><dd id="calc-interest">–</dd>
+                <dt>Total repaid on the loan</dt><dd id="calc-total">–</dd>
+            </dl>
+            <p class="calc-note">Estimate only. Banks add valuation, legal and insurance fees and may use different rates.</p>
+        </div>
+    </section>
+
+    <section class="history" id="history">
+        <div class="history-container">
+            <div class="history-content">
+                <h2>Our History</h2>
+                <p>
+                    EstateHub was founded in 2020 with a vision of making property buying, selling and renting easier for everyone. We started as a small real estate agency and have grown into a trusted platform connecting clients with quality properties across Nairobi and beyond.
+                </p>
+                <p>
+                    Our mission is to provide reliable property information, excellent customer service and affordable housing opportunities while helping people find places they proudly call home.
+                </p>
+            </div>
+
+            <div class="history-timeline">
+                <div class="history-item">
+                    <h3>2020</h3>
+                    <p>EstateHub was founded</p>
+                </div>
+                <div class="history-item">
+                    <h3>2022</h3>
+                    <p>We expanded our property listings</p>
+                </div>
+                <div class="history-item">
+                    <h3>2024</h3>
+                    <p>We connected more clients with their dream homes</p>
+                </div>
+                <div class="history-item">
+                    <h3>2026</h3>
+                    <p>We continue growing and improving our services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="agents" id="agents">
+        <div class="section-header">
+            <h2>Meet Our Agents</h2>
+            <p>Our professional agents are ready to help you find your dream property.</p>
+        </div>
+
+        <div class="agent-container">
+            <div class="agent-card">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" data-fallback="images/agent1.svg" alt="James Mwangi">
+                <div class="agent-info">
+                    <h3>James Mwangi</h3>
+                    <p>Property Consultant</p>
+                    <p>Phone: <a class="phone-link" href="tel:0712345678">0712 345 678</a></p>
+                    <a href="mailto:james@example.com">Contact Agent</a>
+                </div>
+            </div>
+
+            <div class="agent-card">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" data-fallback="images/agent2.svg" alt="Sarah Wanjiku">
+                <div class="agent-info">
+                    <h3>Sarah Wanjiku</h3>
+                    <p>Senior Real Estate Agent</p>
+                    <p>Phone: <a class="phone-link" href="tel:0722456789">0722 456 789</a></p>
+                    <a href="mailto:sarah@example.com">Contact Agent</a>
+                </div>
+            </div>
+
+            <div class="agent-card">
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" data-fallback="images/agent3.svg" alt="David Otieno">
+                <div class="agent-info">
+                    <h3>David Otieno</h3>
+                    <p>Property Manager</p>
+                    <p>Phone: <a class="phone-link" href="tel:0733567890">0733 567 890</a></p>
+                    <a href="mailto:david@example.com">Contact Agent</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="viewing" id="viewing">
+        <div class="section-header">
+            <h2>Request a Property Viewing</h2>
+            <p>Interested in a property? Book an appointment with us.</p>
+        </div>
+
+        <div class="viewing-container">
+            <form id="viewing-form" novalidate>
+
+                <div class="form-group">
+                    <label for="customer-name">Full Names *</label>
+                    <input type="text" id="customer-name" placeholder="First and last name" autocomplete="name" required>
+                    <span class="form-error" data-error-for="customer-name"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address *</label>
+                    <input type="email" id="customer-email" placeholder="you@example.com" autocomplete="email" required>
+                    <span class="form-error" data-error-for="customer-email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number *</label>
+                    <div class="phone-row">
+                        <select id="customer-country" aria-label="Country">
+                            <option value="KE">🇰🇪 Kenya (+254)</option>
+                        </select>
+                        <input type="tel" id="customer-phone" inputmode="numeric" maxlength="10" placeholder="0712345678" autocomplete="tel-national" required>
+                    </div>
+                    <small class="form-hint">10 digits, starting with 07 or 01</small>
+                    <span class="form-error" data-error-for="customer-phone"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="selected-property">Select Property *</label>
+                    <select id="selected-property" required>
+                        <option value="">Choose a property</option>
+                    </select>
+                    <span class="form-error" data-error-for="selected-property"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="viewing-date">Preferred Viewing Date *</label>
+                    <input type="date" id="viewing-date" required>
+                    <span class="form-error" data-error-for="viewing-date"></span>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Viewing Request</button>
+                <p id="viewing-success" class="form-success" role="status" hidden></p>
+            </form>
+        </div>
+    </section>
+
+    <dialog id="property-dialog">
+        <img id="dialog-img" alt="">
+        <div class="dialog-body">
+            <h3 id="dialog-name"></h3>
+            <p class="location" id="dialog-location"></p>
+            <p class="price" id="dialog-price"></p>
+            <p id="dialog-facts" class="dialog-facts"></p>
+            <p id="dialog-desc"></p>
+        </div>
+        <div class="dialog-actions">
+            <a href="#viewing" class="property-btn" id="dialog-book">Book a viewing</a>
+            <button type="button" id="dialog-close">Close</button>
+        </div>
+    </dialog>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>EstateHub</h2>
+                <p>Your trusted partner in finding the perfect property.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#agents">Agents</a>
+                <a href="#viewing">Book a Viewing</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: info@estatehub.com</p>
+                <p>Phone: 0700 123 456</p>
+                <p>Nairobi, Kenya</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EstateHub. All Rights Reserved. · <a href="admin.html" style="display:inline;color:#ddd">Admin</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
